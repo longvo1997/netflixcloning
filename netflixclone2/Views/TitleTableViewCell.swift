@@ -11,7 +11,7 @@ import SDWebImage
 
 class TitleTableViewCell: UITableViewCell {
 
-    let identifier = "TitleTableViewCell"
+    static let identifier = "TitleTableViewCell"
     
     private let playTitleButton: UIButton = {
             let button = UIButton()
