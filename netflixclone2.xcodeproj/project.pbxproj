@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		523F52222FAB2BBE0074B004 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 523F52212FAB2BBE0074B004 /* SDWebImage */; };
+		523F52242FAB2BBE0074B004 /* SDWebImageMapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 523F52232FAB2BBE0074B004 /* SDWebImageMapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		523F517C2FA9A15D0074B004 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -65,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				523F52242FAB2BBE0074B004 /* SDWebImageMapKit in Frameworks */,
+				523F52222FAB2BBE0074B004 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +132,8 @@
 			);
 			name = netflixclone2;
 			packageProductDependencies = (
+				523F52212FAB2BBE0074B004 /* SDWebImage */,
+				523F52232FAB2BBE0074B004 /* SDWebImageMapKit */,
 			);
 			productName = netflixclone2;
 			productReference = 523F51652FA9A15B0074B004 /* netflixclone2.app */;
@@ -208,6 +217,9 @@
 			);
 			mainGroup = 523F515C2FA9A15B0074B004;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				523F52202FAB2BBE0074B004 /* XCRemoteSwiftPackageReference "SDWebImage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 523F51662FA9A15B0074B004 /* Products */;
 			projectDirPath = "";
@@ -587,6 +599,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		523F52202FAB2BBE0074B004 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.21.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		523F52212FAB2BBE0074B004 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 523F52202FAB2BBE0074B004 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		523F52232FAB2BBE0074B004 /* SDWebImageMapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 523F52202FAB2BBE0074B004 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImageMapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 523F515D2FA9A15B0074B004 /* Project object */;
 }
