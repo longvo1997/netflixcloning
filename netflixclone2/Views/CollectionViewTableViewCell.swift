@@ -61,14 +61,14 @@ class CollectionViewTableViewCell: UITableViewCell {
     private func downloadTitleAt(indexPath: IndexPath) {
       
         
-        DataPersistenceManager.shared.downloadTitleWith(model: titles[indexPath.row]) { (result) in
-            switch result {
-            case .success:
-                print("da tai xuong cho database")
-            case .failure(let error):
-                print(error.localizedDescription)
-            }
-        }
+        DataPersistenceManager.shared.downloadTitleWith(model: titles[indexPath.row]) { result in
+                    switch result {
+                    case .success():
+                        NotificationCenter.default.post(name: NSNotification.Name("downloaded"), object: nil)
+                    case .failure(let error):
+                        print(error.localizedDescription)
+                    }
+                }
             
 
         }
@@ -141,4 +141,6 @@ func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection s
            
            return config
        }
+    
+    
 }
