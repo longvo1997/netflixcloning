@@ -11,7 +11,7 @@ import Foundation
 struct Constants {
     static let API_KEY = "6f47a6b38e80819b014913313a102faf"
     static let baseURL = "https://api.themoviedb.org"
-    static let YoutubeAPI_KEY = "AIzaSyDqX8axTGeNpXRiISTGL7Tya7fjKJDYi4g"
+    static let YoutubeAPI_KEY = "AIzaSyA160vsF38n4R_dgnw2ai77m5UtKPoqTWE"
     static let YoutubeBaseURL = "https://youtube.googleapis.com/youtube/v3/search?"
 }
 
